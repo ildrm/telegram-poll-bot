@@ -1,0 +1,17 @@
+# SQLite database (contains user data — never commit)
+polls.db
+polls.db-shm
+polls.db-wal
+
+# Logs
+*.log
+
+# Local secrets / env
+.env
+.env.local
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
